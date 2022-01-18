@@ -1,0 +1,4 @@
+Generar un cuadro sinóptico sobre las versiones de Windows a lo largo de la historia.
+![https://github.com/FundComputacionles-P-Oct21-Feb22/consulta01-2bim-Amonint/blob/main/Amarillo%20Negro%20Sencillo%20Empresa%20Mapa%20Mental.png](https://github.com/FundComputacionles-P-Oct21-Feb22/consulta01-2bim-Amonint/blob/main/Amarillo%20Negro%20Sencillo%20Empresa%20Mapa%20Mental.png)
+
+Generar un cuadro sinóptico sobre las versiones de la distribución de GNU/Linux Debian
