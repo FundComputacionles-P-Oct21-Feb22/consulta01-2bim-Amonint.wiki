@@ -5,5 +5,6 @@
 ![https://github.com/FundComputacionles-P-Oct21-Feb22/consulta01-2bim-Amonint/blob/main/Amarillo%20Negro%20Sencillo%20Empresa%20Mapa%20Mental%20(1).png](https://github.com/FundComputacionles-P-Oct21-Feb22/consulta01-2bim-Amonint/blob/main/Amarillo%20Negro%20Sencillo%20Empresa%20Mapa%20Mental%20(1).png)
 # 3. Generar un cuadro sinóptico sobre las versiones de la distribución de GNU/Linux Ubuntu
 ![https://github.com/FundComputacionles-P-Oct21-Feb22/consulta01-2bim-Amonint/blob/main/Amarillo%20Negro%20Sencillo%20Empresa%20Mapa%20Mental%20(2).png](https://github.com/FundComputacionles-P-Oct21-Feb22/consulta01-2bim-Amonint/blob/main/Amarillo%20Negro%20Sencillo%20Empresa%20Mapa%20Mental%20(2).png)
-# 3. Generar un cuadro sinóptico sobre las versiones de la distribución de GNU/Linux Fedora
+# 4. Generar un cuadro sinóptico sobre las versiones de la distribución de GNU/Linux Fedora
 ![https://github.com/FundComputacionles-P-Oct21-Feb22/consulta01-2bim-Amonint/blob/main/Amarillo%20Negro%20Sencillo%20Empresa%20Mapa%20Mental%20(3).png](https://github.com/FundComputacionles-P-Oct21-Feb22/consulta01-2bim-Amonint/blob/main/Amarillo%20Negro%20Sencillo%20Empresa%20Mapa%20Mental%20(3).png)
+# 4. Generar un cuadro sinóptico sobre las versiones de la distribución de MacOs
